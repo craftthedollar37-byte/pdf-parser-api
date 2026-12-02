@@ -2,3 +2,4 @@ flask
 pdfplumber
 pandas
 gunicorn
+requests
